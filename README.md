@@ -28,3 +28,5 @@ Upload any CSV file and instantly see its patterns: the first rows, summary stat
 ## Screenshot
 
 ![Results](screenshot.png)
+
+![Chart](chart.png)
