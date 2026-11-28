@@ -24,3 +24,7 @@ Upload any CSV file and instantly see its patterns: the first rows, summary stat
 - How a web form sends a file to a Python server
 - Reading and summarizing data with pandas
 - Turning a chart into an image that a web page can display
+
+## Screenshot
+
+![Results](screenshot.png)
